@@ -31,3 +31,6 @@ coverage.xml
 /env/
 .env
 .venv
+*.7z
+Thumbs.db
+.DS_Store
